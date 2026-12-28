@@ -1,76 +1,240 @@
-§1011.1 General.
-The purpose of this subpart A is to elaborate on the revocation rights in 15 U.S.C. 1703, by enumerating certain conditions under which purchasers may exercise revocation rights. Generally, whenever revocation rights are available, they apply to promissory notes, as well as traditional agreements.
-§1011.2 Revocation regardless of registration.
-All purchasers have the option to revoke a contract or lease with regard to a lot not exempt under §§1010.5 through 1010.11 and 1010.14 until midnight of the seventh day after the day that the purchaser signs a contract or lease. If a purchaser is entitled to a longer revocation period under state law, that period is deemed the Federal revocation period rather than the 7 days, and all contracts and agreements (including promissory notes) shall so state.
-§1011.4 Contract requirements and revocation.
-(a) In accordance with 15 U.S.C. 1703(d)(3), the refund to the purchaser is calculated by subtracting from the amount described in 15 U.S.C. 1703(d)(3)(B), the greater of:
-(1) Fifteen percent of the purchase or lease price of the lot (excluding interest owed) at the time of the default or breach of contract or agreement; or
-(2) The amount of damages incurred by the seller or lessor due to the default or breach of contract.
-(b) For the purposes of this section:
-Damages incurred by the seller or lessor means actual damages resulting from the default or breach, as determined by the law of the jurisdiction governing the contract. However, no damages may be specified in the contract or agreement, except a liquidated damages clause not exceeding 15 percent of the purchase price of the lot, excluding any interest owed.
-Purchase price means the cash sales price of the lot shown on the contract.
-(c) The contractual requirements of 15 U.S.C. 1703(d) do not apply to the sale of a lot for which, within 180 days after the signing of the sales contract, the purchaser receives a warranty deed or, where warranty deeds are not commonly used, its equivalent under state law.
-§1011.5 Reimbursement.
-If a purchaser exercises rights under 15 U.S.C. 1703(b), (c), or (d), but cannot reconvey the lot in substantially similar condition, the developer may subtract from the amount paid by the purchaser, and otherwise due to the purchaser under 15 U.S.C. 1703, any diminished value in the lot caused by the acts of the purchaser.
-§1011.10 General.
-Sales practices means any conduct or advertising by a developer or its agents to induce a person to buy or lease a lot. This subpart describes certain unlawful sales practices and provides standards to illustrate what other sales practices are considered misleading in light of certain circumstances in which they are made and within the context of the overall offer and sale or lease.
-§1011.15 Unlawful sales practices-statutory provisions.
-The statutory prohibitions against fraudulent or misleading sales practices are set forth at 15 U.S.C. 1703(a). With respect to the prohibitions against representing that certain facilities will be provided or completed unless there is a contractual obligation to do so by the developer:
-(a) The contractual covenant to provide or complete the services or amenities may be conditioned only upon grounds that are legally sufficient to establish impossibility of performance in the jurisdiction where the services or amenities are being provided or completed;
-(b) Contingencies such as acts of God, strikes, or material shortages are recognized as permissible to defer completion of services or amenities; and
-(c) In creating these contractual obligations developers have the option of incorporating by reference the Property Report in effect at the time of the sale or lease. If a developer chooses to incorporate the Property Report by reference, the effective date of the Property Report being included by reference must be specified in the contract of sale or lease.
-§1011.20 Unlawful sales practices-regulatory provisions.
-In selling, leasing or offering to sell or lease any lot in a subdivision it is an unlawful sales practice for any developer or agent, directly or indirectly, to:
-(a) Give the Property Report to a purchaser along with other materials when done in such a manner so as to conceal the Property Report from the purchaser.
-(b) Give a contract to a purchaser or encourage him to sign anything before delivery of the Property Report.
-(c) Refer to the Property Report or Offering Statement as anything other than a Property Report or Offering Statement.
-(d) Use any misleading practice, device or representation which would deny a purchaser any cancellation or refund rights or privileges granted the purchaser by the terms of a contract or any other document used by the developer as a sales inducement.
-(e) Refuse to deliver a Property Report to any person who exhibits an interest in buying or leasing a lot in the subdivision and requests a copy of the Property Report.
-(f) Use a Property Report, note, contract, deed or other document prepared in a language other than that in which the sales campaign is conducted, unless an accurate translation is attached to the document.
-(g) Deliberately fail to maintain a sufficient supply of restrictive covenants and financial statements or to deliver a copy to a purchaser upon request as required by §§1010.109(f), 1010.112(d), 1010.209(g), and 1010.212(i).
-(h) Use, as a sales inducement, any representation that any lot has good investment potential or will increase in value unless it can be established, in writing, that:
-(1) Comparable lots or parcels in the subdivision have, in fact, been resold by their owners on the open market at a profit, or;
-(2) There is a factual basis for the represented future increase in value and the factual basis is certain, and;
-(3) The sales price of the offered lot does not already reflect the anticipated increase in value due to any promised facilities or amenities. The burden of establishing the relevancy of any comparable sales and the certainty of the factual basis of the increase in value shall rest upon the developer.
-(i) Represent a lot as a homesite or building lot unless:
-(1) Potable water is available at a reasonable cost;
-(2) The lot is suitable for a septic tank operation or there is reasonable assurance that the lot can be served by a central sewage system;
-(3) The lot is legally accessible; and
-(4) The lot is free from periodic flooding.
-§1011.25 Misleading sales practices.
-Generally, promotional statements or material will be judged on the basis of the affirmative representations contained therein and the reasonable inferences to be drawn therefrom, unless the contrary is affirmatively stated or appears in promotional material, or unless adequate safeguards have been provided by the seller to reasonably guarantee the occurrence of the thing inferred. For example, when a lot is represented as being sold by a warranty deed, the inference is that the seller can and will convey fee simple title free and clear of all liens, encumbrances, and defects except those which are disclosed in writing to the prospective purchaser prior to conveyance. The following advertising and promotional practices, while not all inclusive, are considered misleading, and are used to evaluate a developer's or agent's representations in determining possible violations of the Act or regulations. In this section “represent” carries its common meaning.
-(a) Proposed improvements. References to proposed improvements of any land unless it is clearly indicated that the improvements are only proposed or what the completion date is for the proposed improvement.
-(b) Off-premises representations. Representing scenes or proposed improvements other than those in the subdivision unless
-(1) It is clearly stated that the scenes or improvements are not related to the subdivision offered; or
-(2) In the case of drawings that the scenes or improvements are artists' renderings;
-(3) If the areas or improvements shown are available to purchasers, what the distance in road miles is to the scenes or improvements represented.
-(c) Land use representations. Representing uses to which the offered land can be put unless the land can be put to such use without unreasonable cost to the purchaser and unless no fact or circumstance exists which would prohibit the immediate use of the land for its represented use.
-(d) Use of “road” and “street.” Using the words “road” or “street” unless the type of road surface is disclosed. All roads and streets shown on subdivision maps are presumed to be of an all-weather graded gravel quality or higher and are presumed to be traversable by conventional automobile under all normal weather conditions unless otherwise shown on the map.
-(e) Road access and use. Representing the existence of a road easement or right-of-way unless the easement or right-of-way is dedicated to the public, to property owners or to the appropriate property owners association.
-(f) Waterfront property. References to waterfront property, unless the property being offered actually fronts on a body of water. Representations which refer to “canal” or “canals” must state the specific use to which such canal or canals can be put.
-(g) Maps and distances.
-(1) The use of maps to show proximity to other communities, unless the maps are drawn to scale and scale included, or the specific road mileage appears in easily readable print.
-(2) The use of the terms such as “minutes away,” “short distance,” “only miles,” or “near” or similar terms to indicate distance unless the actual distance in road miles is used in conjunction with such terms. Road miles will be measured from the approximate geographical center of the subdivided lands to the approximate downtown or geographical center of the community.
-(h) Lot size. Representation of the size of a lot offered unless the lot size represented is exclusive of all easements to which the lot may be subject, except for those for providing utilities to the lot.
-(i) “Free” lots. Representing lots as “free” if the prospective purchaser is required to give any consideration whatsoever, offering lots for “closing costs only” when the closing costs are substantially more than customary, or when an additional lot must be purchased at a higher price.
-(j) Pre-development prices. References to pre-development sales at a lower price because the land has not yet been developed unless there are plans for development, and reasonable assurance is available that the plans will be completed.
-(k) False reports of lot sales. Repeatedly announcing that lots are being sold or to make repetitive announcements of the same lot being sold when in fact this is not the case.
-(l) Guaranteed refund. Use of the word “guarantee” or phrase “guaranteed refund” or similar language implying a money-back guarantee unless the refund is unconditional.
-(m) Discount certificates. The use of discount certificates when in fact there is no actual price reduction or when a discount certificate is regularly used.
-(n) Lot exchanges. Representations regarding property exchange privileges unless any applicable conditions are clearly stated.
-(o) Resale program. Making any representation that implies that the developer or agent will resell or repurchase the property being offered at some future time unless the developer or agent has an ongoing program for doing so.
-(p) Symbols for conditions. The use of asterisks or any other reference symbol or oral parenthetical expression as a means of contradicting or substantially changing any previously made statement or as a means of obscuring material facts.
-(q) Proposed public facilities. References to a proposed public facility unless money has been budgeted for construction of the facility and is available to the public authority having the responsibility of construction, or unless disclosure of the existing facts concerning the public facility is made.
-(r) Non-profit or institutional name use. The use of names or trade styles which imply that the developer is a nonprofit research organization, public bureau, group, etc., when such is not the case.
-§1011.27 Fair housing.
-Title VIII of the Civil Rights Act of 1968, 42 U.S.C. 3601, et seq., and its implementing regulations and guidelines apply to land sales transactions to the extent warranted by the facts of the transaction.
-§1011.30 Persons to whom subpart B is inapplicable.
-Newspaper or periodical publishers, job printers, broadcasters, or telecasters, or any of the employees thereof, are not subject to this subpart unless the publishers, printers, broadcasters, or telecasters:
-(a) Have actual knowledge of the falsity of the advertisement or
-(b) Have any interest in the subdivision advertised or
-(c) Also serve directly or indirectly as the advertising agent or agency for the developer.
-§1011.50 Advertising disclaimers; subdivisions registered and effective with the Bureau.
-(a) The following disclaimer statement shall be displayed below the text of all printed material and literature used in connection with the sale or lease of lots in a subdivision for which an effective Statement or Record is on file with the Director: “Obtain the Property Report required by Federal law and read it before signing anything. No Federal agency has judged the merits or value, if any, of this property.” If the material or literature consists of more than one page, it shall appear at the bottom of the front page. The disclaimer statement shall be set in type of at least ten point font.
-(b) If the advertising is of a classified type; is not more than five inches long and not more than one column in print wide, the disclaimer statement may be set in type of at least six point font.
-(c) This disclaimer statement need not appear on billboards, on normal size matchbook folders or business cards which are used in advertising nor in advertising of a classified type which is less than one column in print wide and is less than five inches long.
-(d) A developer who is required by any state, or states, to display an advertising disclaimer in the same location, or one of equal prominence, as that of the Federal disclaimer, may combine the wording of the disclaimers. All of the wording of the Federal disclaimer must be included in the resulting combined disclaimer.
+Regulatory agenda
+2026 Regulatory Plan and the Unified Agenda of Federal Regulatory and Deregulatory ActionsCFPB Statement of Regulatory Priorities Preamble-The CFPB's preamble to the 2026 Unified Agenda.Agency rule list-The CFPB's active rulemaking plans (includes pre-rule, proposed rule, and final rule activities).Long-term actions-Long-term actions are items under development but for which the CFPB does not expect to have a regulatory action before June 2027.Completed actions list-Rulemakings actions that the CFPB has completed or withdrawn since publishing its last agenda.
+Earlier editions of the CFPB's Unified Agenda can be found on reginfo.gov under Historical Unified Agenda .
+Page last modified Oct. 22, 2026
+@
+12:48 PM EDT
+Rules under development
+Before issuing a final rule, the CFPB generally announces and explains its proposals to address an issue and invites public comment.
+You can find all notices requesting public comment on our comprehensive “Notice and Opportunities for Comment” page.
+Browse notices and opportunities for comment
+Types of rules listed on this pageProposed RuleA proposed rule announces and explains the Bureau's proposal to address an issue and invites the public to comment. The proposed rule and the public comments received on it form the basis of the final rule.Advanced Notice of Proposed RulemakingAn optional early step in CFPB rulemaking. Used to get initial public input on certain key aspects of potential rulemakings.
+Filter rules under development
+Search by keyword(s)
+Category
+Advance notice of proposed rulemaking
+Proposed rule
+Topics
+Access to credit
+Arbitration
+Auto loans
+Banking
+Business loans
+Call for evidence
+Checking account
+Civil Penalty Fund
+Compliance
+Credit CARD Act
+Credit cards
+Credit reports and scores
+Credit unions
+Data
+Debit cards
+Debt collection
+Deceptive practices
+Disasters and emergencies
+Discrimination
+Electronic payments
+Enforcement
+Equal Credit Opportunity Act
+Fair Credit Reporting Act
+Fair Debt Collection Practices Act
+Fair lending
+Financial education
+Financial service providers
+FOIA
+Foreclosure
+Home Mortgage Disclosure Act
+Identity theft and fraud
+Innovation
+Junk fees
+Medical debt
+Military Lending Act
+Money transfers
+Mortgages
+Mortgage servicing
+Overdraft
+Payday loans
+Privacy
+Real Estate Settlement Procedures Act (RESPA)
+Redlining
+Regulation B
+Regulation E
+Regulation V
+Remittances
+Reverse mortgages
+Rulemaking
+Servicemembers
+Small dollar lending
+Student loans
+Supervision
+Truth in Lending Act (TILA)
+UDAAPs
+Virtual currency
+Date range
+From:
+To:
+Apply filters
+Clear filters
+Page last modified Oct. 13, 2026
+@
+05:10 PM EDT
+Further reading
+Newsroom
+CFPB Announces Joint Final Rule on Adopting Uniform Standards for Reporting Financial Data
+JUN 25, 2026
+Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans
+DEC 15, 2025
+View more
+Final rules
+Rules listed here are final rules issued by the CFPB. To identify all the rules related to a single consumer financial product, use the filter tool below.
+Types of final rulesFinal RuleOther than interim final rules, this includes all CFPB final rules, including procedural and interpretive rules. Generally, final rules go through notice and comment before issuance.Interim Final RuleUnder some circumstances, the CFPB may issue final rules without a comment period before issuance. The CFPB may request comment on these rules and may later alter the rules, if necessary.
+Filter final rules
+Search by keyword(s)
+Category
+Final rule
+Interim final rule
+Topics
+Access to credit
+Add-on products
+Adjudication
+Arbitration
+Auto loans
+Banking
+Business loans
+Checking account
+Civil Penalty Fund
+Compliance
+Consumer complaints
+Consumer Financial Protection Bureau
+Credit CARD Act
+Credit cards
+Credit reports and scores
+Credit unions
+Data
+Debit cards
+Debt collection
+Deceptive practices
+Disasters and emergencies
+Discrimination
+Electronic payments
+Enforcement
+Equal Credit Opportunity Act
+Fair Credit Reporting Act
+Fair Debt Collection Practices Act
+Fair lending
+Financial service providers
+FOIA
+Foreclosure
+Home Mortgage Disclosure Act
+Housing counselor
+Identity theft and fraud
+Junk fees
+Medical debt
+Military Lending Act
+Money transfers
+Mortgages
+Mortgage servicing
+Overdraft
+Partnerships
+Payday loans
+People with disabilities
+Personnel
+Prepaid cards
+Privacy
+Real Estate Settlement Procedures Act (RESPA)
+Redlining
+Regulation B
+Regulation C
+Regulation E
+Regulation G
+Regulation H
+Regulation I
+Regulation M
+Regulation N
+Regulation O
+Regulation P
+Regulation V
+Regulation X
+Regulation Z
+Rulemaking
+Small dollar lending
+Student loans
+Supervision
+Tenant screening
+Truth in Lending Act (TILA)
+Date range
+From:
+To:
+Apply filters
+Clear filters
+Page last modified Apr. 12, 2021
+@
+01:32 PM EDT
+Further reading
+Newsroom
+CFPB Announces Joint Final Rule on Adopting Uniform Standards for Reporting Financial Data
+JUN 25, 2026
+2025 HMDA Data on Mortgage Lending Now Available
+MAR 31, 2026
+View more
+Small Business Review Panels
+The CFPB is a data-driven, evidence-based agency that issues regulations only when there is a strong justification for doing so. The Dodd-Frank Act, the law that created the CFPB, requires us to convene a Small Business Review Panel when we are working on a rule that could have a significant economic impact on a substantial number of small entities. Small entities include small businesses, organizations, and small government bodies.
+Each Small Business Review Panel consists of a representative from the CFPB, the Small Business Administration's Chief Counsel for Advocacy, and the Office of Management and Budget's Office of Information and Regulatory Affairs. The panel holds an outreach meeting with a representative group of small entities to discuss the potential rules we are considering. Their feedback helps inform the rulemaking process.
+Title
+Date
+Topic
+Small Business Review Panel for Consumer Reporting Rulemaking
+9/22/2023
+Credit reports and scores
+Small Business Review Panel for Personal Financial Data Rights Rulemaking
+10/27/2022
+Financial Data
+Small Business Review Panel on Automated Valuation Model (AVM) Rulemaking
+2/23/2022
+Mortgages
+Small business advisory review panel for potential rulemaking on small business lending data collection
+9/15/2020
+Small business lending
+Small Business Review Panel on CFPB's Debt Collector and Debt Buyer Rulemaking
+8/25/2016
+Debt collection
+Small business advisory review panel for potential rulemaking on arbitration agreements
+10/20/2015
+Arbitration
+Small business advisory review panel for potential rulemakings for payday, vehicle, title, and similar loans
+4/27/2015
+Payday loans
+Small business review panel for Home Mortgage Disclosure Act rulemaking
+1/28/2014
+Mortgages
+Small business review panel for residential mortgage loan origination standards rulemaking
+5/9/2012
+Mortgages
+Small business review panel for mortgage servicing rulemaking
+4/10/2012
+Mortgages
+Small business review panel for integration of TILA and RESPA mortgage disclosure requirements rulemaking
+2/21/2012
+Mortgage
+How the panel worksBefore the outreach meeting, the panel will distribute materials to each participant, including general background, an overview of the proposals being considered, and a list of issues and questions we will discuss with the participants. We post these materials on our website simultaneously so our rulemaking plans are transparent.Small entity representatives are given time to study the materials and we follow up with them to see if they have questions. Then, during the meeting, the panel hears from the representatives about the regulatory proposals. Representatives typically discuss the anticipated compliance requirements and potential costs of the proposed rule. In addition to providing verbal feedback during the meeting, the small entity representatives may submit written comments.Panel meetingsThe panel's meetings are not public, but we publish meeting materials on our website. We want a free and open discussion with the small entity representatives, and we think the best way to do that is to keep the meetings small. We will summarize our discussions in the panel report.What happens nextWithin 60 days of meeting, the panel will complete a report on the input we received from the small entity representatives. The report may include any significant alternatives that would minimize economic impacts. The CFPB will publish the panel's report no later than when it issues a proposed rule, which is the next step in the rulemaking process. We will keep seeking feedback from consumers, consumer advocates, other regulators, small businesses, and other industry representatives throughout the rulemaking process.
+Page last modified Dec. 21, 2026
+@
+09:42 AM EST
+Regulatory Agenda
+Rules Under Development
+Final Rules
+Small Business Review Panels
+Petitions for Rulemaking
+Consumer Advisory Board
+Consumer Advisory Board
+Per statute, the Consumer Advisory Board (CAB) is comprised of experts on consumer protection, financial services, community development, fair lending, civil rights, underserved communities, and communities that have been significantly impacted by higher priced mortgage loans. CAB members provide market intelligence, advice, inform us about emerging practices or trends in the consumer finance industry, and share analysis and recommendations.
+The Consumer Advisory Board (CAB) is established pursuant to the Consumer Financial Protection Act (12 U.S.C. §5494), and its operations are controlled by the Federal Advisory Committee Act, which applies to the Bureau through 12 U.S.C. §5493(h).Related documentsConsumer Advisory Board Charter Members Archive of past meetingsPast advisory committeesTaskforce on Federal Consumer Financial Law
+Page last modified Dec. 18, 2026
+@
+09:09 AM EST
+Contact Information
+Consumer Advisory Board
+The Consumer Advisory Board is made up of a variety of consumer financial industry experts. The board informs us about emerging practices or trends and shares analysis and recommendations. Contact us to learn more.
+Email
+CAB@consumerfinance.gov

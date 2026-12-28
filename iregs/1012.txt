@@ -1,71 +1,240 @@
-§1012.30 Scope of this subpart.
-This subpart applies to and governs procedures under which developers may obtain prefiling assistance and be notified of and permitted to correct deficiencies in the Statement of Record.
-§1012.35 Prefiling assistance.
-Persons intending to file with the Bureau of Consumer Financial Protection, Office of Supervision Examinations may receive advice of a general nature as to the preparation of the filing including information as to proper format to be used and the scope of the items to be included in the format. Inquiries and requests for informal discussions with staff members should be directed to the Consumer Financial Protection Bureau, Interstate Land Sales Registration Program, 1700 G Street NW., Washington, DC 20552.
-§1012.40 Processing of filings.
-(a) Statements of Record and accompanying filing fees will be received on behalf of the Director by the Office of Supervision Examinations, for determination of whether the criteria set forth in paragraphs (a)(1) through (3) of this section have been satisfied. Where it appears that all three criteria are satisfied and it is otherwise practicable, acceleration of the effectiveness of the Statement of Record will normally be granted.
-(1) Completeness of the statement
-(2) Adequacy of the filing fee, and
-(3) Adequacy of disclosure.
-(b) Filings intended as Statements of Record but which do not comply in form with §§1010.105 and 1010.120 of this chapter, whichever is applicable, and Statements of Record accompanied by inadequate filing fees will not be effective to accomplish any purpose under the Act. At the discretion of the Interstate Land Sales Registration Program, such filings and any moneys accompanying them may be immediately returned to the sender or after notification may be held pending the sender's appropriate response.
-(c) Persons filing incomplete or inaccurate Statements of Record will be notified of the deficiencies therein by the Suspension Notice procedure described in §1010.45(a) of this chapter.
-§§1012.105-1012.200 [Reserved]
-§1012.205 Suspension notice prior to effective date.
-A suspension pursuant to §1010.45(a) of this chapter shall be effected by service of a suspension notice which shall contain:
-(a) An identification of the filing to which the notice applies.
-(b) A specification of the deficiencies of form, disclosure, accuracy, documentation or fee tender which constitute the grounds under §1010.45(a) of this chapter, of the suspension, and of the additional or corrective procedure, information, documentation, or tender which will satisfy the Director's requirements.
-(c) A notice of the hearing rights of the developer under §1012.210 and of the procedures for invoking those rights.
-(d) A notice that, unless otherwise ordered, the suspension shall remain in effect until 30 days after the developer cures the specified deficiencies as required by the notice.
-§1012.210 Hearings-suspension notice prior to effective date.
-(a) A developer, upon receipt of a suspension notice issued pursuant to §1010.45(a) of this chapter, may obtain a hearing by filing a written request in accordance with the instructions regarding such request contained in the suspension notice. Such a request must be filed within 15 days of receipt of the suspension notice and must be accompanied by an answer and 3 copies thereof signed by the respondent or the respondent's attorney conforming to the requirements of 1081.201(b) and (c).
-(b) When a hearing is requested pursuant to paragraph (a) of this section, such hearing shall be held within 20 days of receipt of the request. The time and place for hearing shall be fixed with due regard for the public interest and the convenience and necessity of the parties or their representatives.
-(c) A request for hearing filed pursuant to paragraph (a) of this section shall not interrupt or annul the effectiveness of the suspension notice, and suspension of the effective date of the Statement or amendment shall continue until vacated by order of the Director or administrative law judge. Except in cases in which the developer shall waive or withdraw the request for such hearing, or shall fail to pursue the same by appropriate appearance at a hearing duly scheduled, noticed and convened, the suspended filing shall be reinstated in the event of failure of the Director to schedule, give notice of or hold a duly-requested hearing within the time specified in paragraph (b) of this section, or in the event of a finding that the Director has failed to support at such hearing the propriety of the suspension with respect to the material issues of law and fact raised by the answer. Such reinstatement shall be effective on the date on which the filing would have become effective had no notice of suspension been issued with respect to it.
-(d) If there is an outstanding suspension notice under §1010.45(a) with respect to the same matter for which a suspension order under §1010.45(b)(3) is issued, the notice and order shall be consolidated for the purposes of hearing. In the event that allegations upon which the suspension notice and suspension order are based are identical, only one answer need be filed.
-§1012.215 Notice of proceedings subsequent to effective date.
-A proceeding pursuant to §1010.45(b)(1) of this chapter is commenced by issuance and service of a notice which shall contain:
-(a) A clear and accurate identification of the filing or filings to which the notice relates.
-(b) A clear and concise statement of material facts, sufficient to inform the respondent with reasonable definiteness of the statements, omissions, conduct, circumstances or practices alleged to constitute the grounds for the proposed suspension order under §1010.45(b)(1) of this chapter.
-(c) A notice of hearing rights of the developer under §1012.220 and of the procedures for invoking those rights.
-(d) Designation of the administrative law judge appointed to preside over pre-hearing procedures and over the hearings.
-(e) A notice that failure to file an answer conforming to the requirements of §1081.201(b) and (c) will result in an order suspending the Statement of Record.
-§1012.220 Hearings-notice of proceedings subsequent to effective date.
-(a) A developer, upon receipt of a notice of proceedings issued pursuant to §1010.45(b)(1) of this chapter, may obtain a hearing by filing a written request in accordance with the instructions regarding such request contained in the notice of proceedings. Such a request must be filed within 15 days of receipt of the notice of proceedings and must be accompanied by an answer conforming to the requirements of §1081.201(b) and (c).
-(b) When a hearing is requested pursuant to paragraph (a) of this section, such hearing shall be held within 45 days of receipt of the request by the Director unless it is determined that it is not in the public interest. The time and place for hearing shall be fixed with due regard for the public interest and the convenience and necessity of the parties or their representatives.
-(c) Failure to answer within the time allowed by paragraph (a) of this section or failure of a developer to appear at a hearing duly scheduled shall result in an appropriate order under §1010.45(b)(1) of this chapter suspending the statement of record. Such order shall be effective as of the date of service or receipt.
-§1012.225 Suspension order for failure to cooperate.
-A suspension pursuant to §1010.45(b)(2) of this chapter shall be effected by service of a suspension order which shall contain:
-(a) An identification of the filing to which the order applies.
-(b) Bases for issuance of order.
-(c) A notice of the hearing rights of the developer under §1012.235 the procedures for invoking those rights.
-(d) A statement that the order shall remain in effect until the developer has complied with the Director's requirements.
-§1012.230 Suspension order pending amendments.
-A suspension pursuant to paragraph (b)(3) of §1010.45 of this chapter shall be effected by service of a suspension order which shall contain:
-(a) An identification of the filing to which the order applies.
-(b) An identification of the amendment to the filing which generated the order.
-(c) A statement that the issuance of the order is necessary or appropriate in the public interest or for the protection of purchasers.
-(d) A statement that the order shall remain in effect until the amendment becomes effective.
-(e) A notice of the hearing rights of the developer under §1012.235 and of the procedure for invoking those rights.
-§1012.235 Hearings-suspension orders for failure to cooperate and pending amendments.
-(a) A developer, upon receipt of a suspension order issued pursuant to §1010.45(b)(2) or §1010.45(b)(3) of this chapter, may obtain a hearing by filing a written request in accordance with the instructions regarding such request contained in the suspension order. Such request must be filed within 15 days of receipt of the suspension order and must be accompanied by an answer and 3 copies thereof signed by the respondent or respondent's attorney conforming to the requirements of §1081.201(b) and (c).
-(b) When a hearing is requested pursuant to paragraph (a) of this section, such hearing shall be held within 20 days of receipt of the request. The time and place for hearing shall be fixed with due regard for the public interest and the convenience and necessity of the parties or their representatives.
-(c) A request for hearing filed pursuant to paragraph (a) of this section shall not interrupt or annul the effectiveness of the suspension order.
-§1012.236 Notice of proceedings to withdraw a State's certification.
-A proceeding pursuant to §1010.505 of this chapter is commenced by issuance and service of a notice which shall contain:
-(a) An identification of the state certification to which the notice applies.
-(b) A clear and concise statement of material facts, sufficient to inform the respondent with reasonable definiteness of the basis for the Director's determination, pursuant to §1010.505, that the State's laws, regulations and the administration thereof, taken as a whole, no longer meet the requirements of subpart C of part 1010.
-(c) A notice of hearing rights of the state under §1012.237 and of the procedures for invoking those rights.
-(d) A notice that failure to file an answer conforming to the requirements of §1081.201(b) and (c) will result in an order suspending the State's certification.
-§1012.237 Hearings-notice of proceedings pursuant to withdrawal of state certification.
-(a) A State, upon receipt of a notice of proceedings issued pursuant to §1010.505 of this chapter, may obtain a hearing by filing a written request in accordance with the instructions regarding such request contained in the notice of proceedings. Such request must be filed within 15 days of receipt of the notice of proceedings and must be accompanied by an answer conforming to the requirements of §1081.201(b) and (c).
-(b) When a hearing is requested pursuant to paragraph (a) of this section, such hearing shall be held within 45 days of receipt of this request. The time and place for the hearing shall be fixed with due regard for the public interest and the convenience and necessity of the parties or their representatives.
-(c) Failure to answer within the time allowed by paragraph (a) of this section or failure to appear at a hearing duly scheduled shall result in an appropriate order under §1010.505 of this chapter withdrawing the State's certification. Such order shall be effective as of the date of service or receipt.
-§1012.238 Notices of proceedings to terminate exemptions.
-A proceeding to terminate a self-determining exemption under §1010.14 or an exemption order under §1010.15 or §1010.16 is commenced by issuance and service of a notice which shall contain:
-(a) In the case of an exemption under §1010.14, an identification of the developer and subdivision to which this notice applies. In the case of an exemption under either §1010.15 or §1010.16, an identification of the exemption order to which the notice applies.
-(b) A clear and concise statement of material facts, sufficient to inform the respondent with reasonable definiteness of the basis for the Director's determination that further exemption from the registration and disclosure requirements is not in the public interest or that the sales or leases do not meet the requirements for exemption, or both.
-(c) A notice of hearing rights of the respondent under §1012.239 and of the procedures for invoking those rights.
-(d) A notice that failure to file an answer conforming to the requirements of §1081.201(b) and (c) will result, in the case of a notice issued under §1010.14, in an order terminating eligibility for the exemption, or, in the case of a notice issued under either §1010.15 or §1010.16, in an order terminating the exemption order.
-§1012.239 Hearings-notice of proceedings pursuant to exemptions.
-(a) A developer, upon receipt of a notice of proceedings issued under §§1010.14, 1010.15, and 1010.16 of this chapter, may obtain a hearing by filing a written request contained in the notice of proceedings. The request must be filed within 15 days of receipt of the notice of proceedings and must be accompanied by an answer conforming to the requirements of §1081.201(b) and (c).
-(b) When a hearing is requested pursuant to paragraph (a) of this section, such hearing shall be held within 45 days of receipt of this request. The time and place for the hearing shall be fixed with due regard for the public interest and the convenience and necessity of the parties of their representatives.
-(c) Failure to answer within the time allowed by paragraph (a) of this section, or failure to appear at a duly scheduled hearing shall result in an appropriate order under §1010.14, §1010.15, or §1010.16 of this chapter terminating the developer's exemption. The order shall be effective as of the date of service or receipt.
+Regulatory agenda
+2026 Regulatory Plan and the Unified Agenda of Federal Regulatory and Deregulatory ActionsCFPB Statement of Regulatory Priorities Preamble-The CFPB's preamble to the 2026 Unified Agenda.Agency rule list-The CFPB's active rulemaking plans (includes pre-rule, proposed rule, and final rule activities).Long-term actions-Long-term actions are items under development but for which the CFPB does not expect to have a regulatory action before June 2027.Completed actions list-Rulemakings actions that the CFPB has completed or withdrawn since publishing its last agenda.
+Earlier editions of the CFPB's Unified Agenda can be found on reginfo.gov under Historical Unified Agenda .
+Page last modified Oct. 22, 2026
+@
+12:48 PM EDT
+Rules under development
+Before issuing a final rule, the CFPB generally announces and explains its proposals to address an issue and invites public comment.
+You can find all notices requesting public comment on our comprehensive “Notice and Opportunities for Comment” page.
+Browse notices and opportunities for comment
+Types of rules listed on this pageProposed RuleA proposed rule announces and explains the Bureau's proposal to address an issue and invites the public to comment. The proposed rule and the public comments received on it form the basis of the final rule.Advanced Notice of Proposed RulemakingAn optional early step in CFPB rulemaking. Used to get initial public input on certain key aspects of potential rulemakings.
+Filter rules under development
+Search by keyword(s)
+Category
+Advance notice of proposed rulemaking
+Proposed rule
+Topics
+Access to credit
+Arbitration
+Auto loans
+Banking
+Business loans
+Call for evidence
+Checking account
+Civil Penalty Fund
+Compliance
+Credit CARD Act
+Credit cards
+Credit reports and scores
+Credit unions
+Data
+Debit cards
+Debt collection
+Deceptive practices
+Disasters and emergencies
+Discrimination
+Electronic payments
+Enforcement
+Equal Credit Opportunity Act
+Fair Credit Reporting Act
+Fair Debt Collection Practices Act
+Fair lending
+Financial education
+Financial service providers
+FOIA
+Foreclosure
+Home Mortgage Disclosure Act
+Identity theft and fraud
+Innovation
+Junk fees
+Medical debt
+Military Lending Act
+Money transfers
+Mortgages
+Mortgage servicing
+Overdraft
+Payday loans
+Privacy
+Real Estate Settlement Procedures Act (RESPA)
+Redlining
+Regulation B
+Regulation E
+Regulation V
+Remittances
+Reverse mortgages
+Rulemaking
+Servicemembers
+Small dollar lending
+Student loans
+Supervision
+Truth in Lending Act (TILA)
+UDAAPs
+Virtual currency
+Date range
+From:
+To:
+Apply filters
+Clear filters
+Page last modified Oct. 13, 2026
+@
+05:10 PM EDT
+Further reading
+Newsroom
+CFPB Announces Joint Final Rule on Adopting Uniform Standards for Reporting Financial Data
+JUN 25, 2026
+Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans
+DEC 15, 2025
+View more
+Final rules
+Rules listed here are final rules issued by the CFPB. To identify all the rules related to a single consumer financial product, use the filter tool below.
+Types of final rulesFinal RuleOther than interim final rules, this includes all CFPB final rules, including procedural and interpretive rules. Generally, final rules go through notice and comment before issuance.Interim Final RuleUnder some circumstances, the CFPB may issue final rules without a comment period before issuance. The CFPB may request comment on these rules and may later alter the rules, if necessary.
+Filter final rules
+Search by keyword(s)
+Category
+Final rule
+Interim final rule
+Topics
+Access to credit
+Add-on products
+Adjudication
+Arbitration
+Auto loans
+Banking
+Business loans
+Checking account
+Civil Penalty Fund
+Compliance
+Consumer complaints
+Consumer Financial Protection Bureau
+Credit CARD Act
+Credit cards
+Credit reports and scores
+Credit unions
+Data
+Debit cards
+Debt collection
+Deceptive practices
+Disasters and emergencies
+Discrimination
+Electronic payments
+Enforcement
+Equal Credit Opportunity Act
+Fair Credit Reporting Act
+Fair Debt Collection Practices Act
+Fair lending
+Financial service providers
+FOIA
+Foreclosure
+Home Mortgage Disclosure Act
+Housing counselor
+Identity theft and fraud
+Junk fees
+Medical debt
+Military Lending Act
+Money transfers
+Mortgages
+Mortgage servicing
+Overdraft
+Partnerships
+Payday loans
+People with disabilities
+Personnel
+Prepaid cards
+Privacy
+Real Estate Settlement Procedures Act (RESPA)
+Redlining
+Regulation B
+Regulation C
+Regulation E
+Regulation G
+Regulation H
+Regulation I
+Regulation M
+Regulation N
+Regulation O
+Regulation P
+Regulation V
+Regulation X
+Regulation Z
+Rulemaking
+Small dollar lending
+Student loans
+Supervision
+Tenant screening
+Truth in Lending Act (TILA)
+Date range
+From:
+To:
+Apply filters
+Clear filters
+Page last modified Apr. 12, 2021
+@
+01:32 PM EDT
+Further reading
+Newsroom
+CFPB Announces Joint Final Rule on Adopting Uniform Standards for Reporting Financial Data
+JUN 25, 2026
+2025 HMDA Data on Mortgage Lending Now Available
+MAR 31, 2026
+View more
+Small Business Review Panels
+The CFPB is a data-driven, evidence-based agency that issues regulations only when there is a strong justification for doing so. The Dodd-Frank Act, the law that created the CFPB, requires us to convene a Small Business Review Panel when we are working on a rule that could have a significant economic impact on a substantial number of small entities. Small entities include small businesses, organizations, and small government bodies.
+Each Small Business Review Panel consists of a representative from the CFPB, the Small Business Administration's Chief Counsel for Advocacy, and the Office of Management and Budget's Office of Information and Regulatory Affairs. The panel holds an outreach meeting with a representative group of small entities to discuss the potential rules we are considering. Their feedback helps inform the rulemaking process.
+Title
+Date
+Topic
+Small Business Review Panel for Consumer Reporting Rulemaking
+9/22/2023
+Credit reports and scores
+Small Business Review Panel for Personal Financial Data Rights Rulemaking
+10/27/2022
+Financial Data
+Small Business Review Panel on Automated Valuation Model (AVM) Rulemaking
+2/23/2022
+Mortgages
+Small business advisory review panel for potential rulemaking on small business lending data collection
+9/15/2020
+Small business lending
+Small Business Review Panel on CFPB's Debt Collector and Debt Buyer Rulemaking
+8/25/2016
+Debt collection
+Small business advisory review panel for potential rulemaking on arbitration agreements
+10/20/2015
+Arbitration
+Small business advisory review panel for potential rulemakings for payday, vehicle, title, and similar loans
+4/27/2015
+Payday loans
+Small business review panel for Home Mortgage Disclosure Act rulemaking
+1/28/2014
+Mortgages
+Small business review panel for residential mortgage loan origination standards rulemaking
+5/9/2012
+Mortgages
+Small business review panel for mortgage servicing rulemaking
+4/10/2012
+Mortgages
+Small business review panel for integration of TILA and RESPA mortgage disclosure requirements rulemaking
+2/21/2012
+Mortgage
+How the panel worksBefore the outreach meeting, the panel will distribute materials to each participant, including general background, an overview of the proposals being considered, and a list of issues and questions we will discuss with the participants. We post these materials on our website simultaneously so our rulemaking plans are transparent.Small entity representatives are given time to study the materials and we follow up with them to see if they have questions. Then, during the meeting, the panel hears from the representatives about the regulatory proposals. Representatives typically discuss the anticipated compliance requirements and potential costs of the proposed rule. In addition to providing verbal feedback during the meeting, the small entity representatives may submit written comments.Panel meetingsThe panel's meetings are not public, but we publish meeting materials on our website. We want a free and open discussion with the small entity representatives, and we think the best way to do that is to keep the meetings small. We will summarize our discussions in the panel report.What happens nextWithin 60 days of meeting, the panel will complete a report on the input we received from the small entity representatives. The report may include any significant alternatives that would minimize economic impacts. The CFPB will publish the panel's report no later than when it issues a proposed rule, which is the next step in the rulemaking process. We will keep seeking feedback from consumers, consumer advocates, other regulators, small businesses, and other industry representatives throughout the rulemaking process.
+Page last modified Dec. 21, 2026
+@
+09:42 AM EST
+Regulatory Agenda
+Rules Under Development
+Final Rules
+Small Business Review Panels
+Petitions for Rulemaking
+Consumer Advisory Board
+Consumer Advisory Board
+Per statute, the Consumer Advisory Board (CAB) is comprised of experts on consumer protection, financial services, community development, fair lending, civil rights, underserved communities, and communities that have been significantly impacted by higher priced mortgage loans. CAB members provide market intelligence, advice, inform us about emerging practices or trends in the consumer finance industry, and share analysis and recommendations.
+The Consumer Advisory Board (CAB) is established pursuant to the Consumer Financial Protection Act (12 U.S.C. §5494), and its operations are controlled by the Federal Advisory Committee Act, which applies to the Bureau through 12 U.S.C. §5493(h).Related documentsConsumer Advisory Board Charter Members Archive of past meetingsPast advisory committeesTaskforce on Federal Consumer Financial Law
+Page last modified Dec. 18, 2026
+@
+09:09 AM EST
+Contact Information
+Consumer Advisory Board
+The Consumer Advisory Board is made up of a variety of consumer financial industry experts. The board informs us about emerging practices or trends and shares analysis and recommendations. Contact us to learn more.
+Email
+CAB@consumerfinance.gov
